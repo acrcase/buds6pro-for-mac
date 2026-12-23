@@ -1,0 +1,4 @@
+*.app/
+tests
+pose-tests
+.DS_Store

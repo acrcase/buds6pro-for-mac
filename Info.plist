@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>buds6pro for mac</string>
+<key>CFBundleIconFile</key><string>buds6pro for mac.icns</string>
+<key>CFBundleIdentifier</key><string>local.buds6proformac</string>
+<key>CFBundleName</key><string>buds6pro for mac</string>
+<key>CFBundleDisplayName</key><string>buds6pro for mac</string>
+<key>CFBundleVersion</key><string>10</string>
+<key>CFBundleShortVersionString</key><string>2.1.6</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>tr</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Redmi Buds 6 Pro pilini okumak ve gürültü denetimi modunu değiştirmek için Bluetooth erişimi gerekir.</string>
+<key>NSAppleEventsUsageDescription</key><string>YouTube videolarını bulmak için Chrome’un normal pencerelerindeki sekme adreslerine, video başlığına ve müzik denetimi için ilgili oynatıcıya erişim gerekir.</string>
+</dict></plist>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "buds6pro for mac · YouTube",
+  "version": "1.2",
+  "description": "YouTube oynatma bilgilerini ve kontrollerini Mac’teki buds6pro for mac paneline bağlar.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2Ju+pbFF8QRabCTF3S134/4LiLQpnNFwnu2T7e2t9rie4KCYYjW2f9UUxUycwi5PtYpWPvCGqFyih7U5WK/fWM3ZsxD5yoCGaq+H5sSeIRj/oeTEAmk4uNqpNj+Rw4G1DLN7ddA3pGhODw/2yuSeDKYcqgt8vLhPt86aqOaRf6/ECQHPA0O5hPnzYDYrV4sjvgMmrzjTf6SYaTzV2NUjoWrpCIlc1RrIE9mHJVOvTyGs6NObWhXrvqJxtzFbtb96ufbZCewePbQKumCTim/gtRwZAvwMb1K97Pglf2K+vU4QLkwxm1U0b82nLQVIzuYsaWc2l0WPmY7WmwekmVZajwIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "player.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
