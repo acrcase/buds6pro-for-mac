@@ -18,7 +18,6 @@
 </p>
 
 <p align="center">
-  <a href="https://acrcase.github.io/buds6pro-for-mac/"><b>Website</b></a> ·
   <a href="https://github.com/acrcase/buds6pro-for-mac/releases/latest"><b>Download</b></a> ·
   <a href="KULLANIM.md"><b>Türkçe kılavuz</b></a>
 </p>
