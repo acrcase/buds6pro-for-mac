@@ -36,7 +36,7 @@ the buds directly over Bluetooth and puts all of that in the menu bar.
 
 ## Features
 
-| | |
+| Feature | What you get |
 | --- | --- |
 | 🔋 **Battery** | Left, right and case, each with its own ring. Shows which bud is charging. Optional percentage next to the menu bar icon (the lower of the two buds). |
 | 🎧 **Noise control** | Switch between Transparency, Off and Noise Cancelling. The highlighted mode is the one read back from the buds, not a guess. |
